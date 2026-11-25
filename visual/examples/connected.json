@@ -7,12 +7,12 @@
   "focus": "component",
   "definitions": [
     {
-      "id": "ourapps-ae.poker-hand-ranking",
+      "id": "clodhub.poker-hand-ranking",
       "name": "Poker hand ranking",
       "kind": "component",
       "status": "example",
-      "package": "ourapps-ae/poker-hand-ranking",
-      "version": "0.9.0",
+      "package": "clodhub/poker-hand-ranking",
+      "version": "0.10.0",
       "ports": [
         {
           "id": "card-deck",
@@ -68,7 +68,7 @@
     {
       "id": "component",
       "name": "Poker hand ranking",
-      "definition": "ourapps-ae.poker-hand-ranking",
+      "definition": "clodhub.poker-hand-ranking",
       "configuration": {}
     },
     {

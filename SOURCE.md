@@ -1,6 +1,6 @@
 # Source mapping
 
-Reference revision: `19905b75dbea89fbfd424d67fe26c81aaed0e018`. Extraction source: the `recipe/` folder of `ourapps-ae/OurPoker`; paths below are relative to it.
+Reference revision: `19905b75dbea89fbfd424d67fe26c81aaed0e018`. Extraction source: the `recipe/` folder of `clodhub/OurPoker`; paths below are relative to it.
 
 - `implementation/server/ranking.ts` <- `server/src/evaluate.ts` lines 1-105 (CATEGORY, pack, straightHigh, evaluate, topRanks, done, describe, compare); `server/src/odds.ts` lines 261-303 (`patternCards`, `bestFive`, `straightCards`); `server/src/pots.ts` lines 61-96 (`COMBINATION_RANKS`, the kicker counting of `showdownOf`).
   - Generalised: the module-level functions became `createHandRanking(codes)`, so rank and suit lookup, rank names and the plural names come from the card-deck's card codes; `handRanking` is the ready instance on the standard codes. `evaluate` now refuses fewer than five, more than seven or non-card inputs (the recipe assumed valid input). New operations: `compareEvaluations` (says whether category, combination or kicker decided, and how many kickers were read; this is the logic that was inline in `showdownOf`), `winners` (best hands among contenders sharing a board; the loop that was inline in `awardPots`), `combinationSize`, `kickers`. The scoring, ranks and names are unchanged: compared with the recipe's `evaluate` on 20000 random five, six and seven card hands, identical score, ranks and name.
