@@ -19,10 +19,10 @@ Dependencies: none.
 `tools.lock.json` pins verification tools: node 26.5. Licence: `Apache-2.0` (`LICENCE`, `NOTICE`).
 
 ## Provided interfaces
-- `interfaces/hand-ranking.json` defines `hand-ranking` (ae/hand-ranking) version 1.0.0: an OpenRPC 1.3.2 document, one method per function (a member of a created object is `<Type>.<member>`), with parameter, result and data types as JSON Schema 2020-12 (`components.schemas`) and thrown errors under `errors`.
+- `interfaces/hand-ranking.json` defines `hand-ranking` (com.clodhub/hand-ranking) version 1.0.0: an OpenRPC 1.3.2 document, one method per function (a member of a created object is `<Type>.<member>`), with parameter, result and data types as JSON Schema 2020-12 (`components.schemas`) and thrown errors under `errors`.
 
 ## Required interfaces
-- `card-deck` (ae/card-deck) version 1.0.0, supplied by the recipe or application.
+- `card-deck` (com.clodhub/card-deck) version 1.0.0, supplied by the recipe or application.
 
 Each `interfaces/required-<id>.json` is a byte copy of the providing component's document.
 

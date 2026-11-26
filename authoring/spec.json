@@ -1,6 +1,7 @@
 {
   "name": "poker-hand-ranking",
-  "version": "0.10.0",
+  "version": "0.11.0",
+  "sourceRevision": "19905b75dbea89fbfd424d67fe26c81aaed0e018",
   "title": "Poker hand ranking",
   "description": "Best five-card poker hand from five to seven cards: category, deciding ranks and kickers, comparison, winners and ties, with English names.",
   "facilities": [
@@ -12,7 +13,7 @@
   "provides": [
     {
       "id": "hand-ranking",
-      "type": "ae/hand-ranking",
+      "type": "com.clodhub/hand-ranking",
       "version": "1.0.0",
       "path": "interfaces/hand-ranking.json"
     }
@@ -20,7 +21,7 @@
   "requires": [
     {
       "id": "card-deck",
-      "type": "ae/card-deck",
+      "type": "com.clodhub/card-deck",
       "version": "1.0.0",
       "path": "interfaces/required-card-deck.json"
     }
@@ -77,13 +78,13 @@
   "classes": [
     {
       "reference": {
-        "name": "clodhub/poker-hand-ranking-class",
+        "name": "pkg:clod/com.clodhub/poker-hand-ranking-class",
         "version": "1.1.0",
-        "digest": "2fe0badeeb5510523275b1685d55ad67af412bf7ee1e9db7d257e3a4c5a09bab"
+        "digest": "8d94d3ce58cee918cc7661ecb7b862ca83bcff9922b1d03bf07f5df253be13d0"
       },
       "descriptor": {
-        "format": 2,
-        "name": "clodhub/poker-hand-ranking-class",
+        "format": 3,
+        "name": "pkg:clod/com.clodhub/poker-hand-ranking-class",
         "version": "1.1.0",
         "title": "Poker hand ranking",
         "summary": "Ranks five to seven cards into poker hands and finds the winners",
@@ -91,7 +92,7 @@
         "presentation": "none",
         "provides": [
           {
-            "type": "ae/hand-ranking",
+            "type": "com.clodhub/hand-ranking",
             "version": "1.0.0",
             "path": "classes/poker-hand-ranking-class/hand-ranking.json",
             "modules": {
@@ -103,7 +104,7 @@
         ],
         "requires": [
           {
-            "type": "ae/card-deck",
+            "type": "com.clodhub/card-deck",
             "version": "1.0.0"
           }
         ],
@@ -120,11 +121,11 @@
           },
           {
             "path": "classes/poker-hand-ranking-class/hand-ranking.json",
-            "digest": "0dfc90c5e65b3762aabec61f2798ae5a9c34153af7ce4ecd573eaf149b88a455"
+            "digest": "1b89996f55dd10b97df528dea6602e150700e7ce725b5deb6070c608764c77c6"
           },
           {
             "path": "classes/poker-hand-ranking-class/runtime.mjs",
-            "digest": "7440f3891614c423f74668cb5a2445fea58bbfa4d7c740c8e8a855d1d9300d43"
+            "digest": "1d85f0dae92d5c6c859cd48a4211a933718ae3e168554a2b00806183c4b661f0"
           }
         ],
         "verification": [
@@ -156,9 +157,9 @@
   ],
   "implements": [
     {
-      "name": "clodhub/poker-hand-ranking-class",
+      "name": "pkg:clod/com.clodhub/poker-hand-ranking-class",
       "version": "1.1.0",
-      "digest": "2fe0badeeb5510523275b1685d55ad67af412bf7ee1e9db7d257e3a4c5a09bab"
+      "digest": "8d94d3ce58cee918cc7661ecb7b862ca83bcff9922b1d03bf07f5df253be13d0"
     }
   ],
   "upstream": [],
